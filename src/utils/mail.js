@@ -6,7 +6,7 @@ const sendEmail = async (options) => {
     theme: "default",
     product: {
       name: "Project Management App",
-      link: "https://project-management-app.com/",
+      link: "https://project-management-1tfp.onrender.com/",
     },
   });
 
