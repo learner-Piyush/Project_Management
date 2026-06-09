@@ -43,7 +43,7 @@ router
   .get(getProjectMembers)
   .post(
     validateProjectPermission([UserRolesEnum.ADMIN]),
-    addMemberToProjectValidator,
+    addMemberToProjectValidator(),
     validate,
     addMembersToProject,
   );
