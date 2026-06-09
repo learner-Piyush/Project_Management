@@ -23,9 +23,11 @@ app.use(
 // import the routes
 import healthcheckRouter from "./routes/healthcheck.route.js";
 import authRouter from "./routes/auth.route.js";
+import projectRouter from "./routes/project.route.js";
 
 app.use("/api/v1/healthcheck", healthcheckRouter);
 app.use("/api/v1/auth", authRouter);
+app.use("/api/v1/projects", projectRouter);
 
 app.get("/", (req, res) => {
   res.send("Welcome to Basecamp!");
